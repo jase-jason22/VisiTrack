@@ -414,3 +414,4 @@ function otp_resend_remaining($conn, $email, $purpose) {
     if (!$rows) return 0;
     return max(0, OTP_RESEND_COOLDOWN - (time() - strtotime($rows[0]['created_at'])));
 }
+//fad

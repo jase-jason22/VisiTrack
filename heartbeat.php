@@ -10,3 +10,4 @@ echo json_encode([
     "expired" => !isset($_SESSION['user_id']),
     "reason"  => $_SESSION['expired_reason'] ?? ''
 ]);
+//asff

@@ -7,3 +7,4 @@ header("Cache-Control: no-store, no-cache, must-revalidate");
 header("Pragma: no-cache");
 
 echo json_encode(["html" => captcha_html(captcha_generate())]);
+//dasd

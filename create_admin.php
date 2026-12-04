@@ -51,3 +51,4 @@ if (mysqli_stmt_execute($stmt)) {
     echo "Error creating admin account: " . mysqli_error($conn) . "\n";
 }
 mysqli_stmt_close($stmt);
+//afa

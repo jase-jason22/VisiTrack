@@ -10,3 +10,4 @@ $reason = $_GET['reason'] ?? '';
 $to = $reason !== '' ? "login.php?expired=" . urlencode($reason) : "login.php";
 header("Location: " . $to);
 exit;
+//saf

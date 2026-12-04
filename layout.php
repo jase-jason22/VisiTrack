@@ -140,3 +140,4 @@ function checkout_form($id, $back) { ?>
     <button class="btn sm">Check out</button>
 </form>
 <?php } ?>
+//anoi

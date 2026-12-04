@@ -52,3 +52,4 @@ page_start("Check-in", "visitor_add.php"); ?>
 </form>
 </div>
 <?php page_end(); ?>    
+//dasd
